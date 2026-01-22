@@ -1,0 +1,74 @@
+"Part Number" Name Color Quantity "Is Spare Part"
+3005 "Brick 1 x 1" Black 1 False
+3024 "Plate 1 x 1" Black 1 True
+3024 "Plate 1 x 1" Black 2 False
+3023 "Plate 1 x 2" Black 2 False
+32062 "Technic Axle 2 Notched" Black 6 False
+3024 "Plate 1 x 1" Blue 1 True
+3024 "Plate 1 x 1" Blue 1 False
+3023 "Plate 1 x 2" Blue 1 False
+3070b "Tile 1 x 1 with Groove" Blue 12 False
+3070b "Tile 1 x 1 with Groove" Blue 1 True
+3005 "Brick 1 x 1" "Dark Bluish Gray" 2 False
+3004 "Brick 1 x 2" "Dark Bluish Gray" 10 False
+3622 "Brick 1 x 3" "Dark Bluish Gray" 4 False
+3003 "Brick 2 x 2" "Dark Bluish Gray" 3 False
+2357 "Brick 2 x 2 Corner" "Dark Bluish Gray" 7 False
+3024 "Plate 1 x 1" "Dark Bluish Gray" 1 True
+3024 "Plate 1 x 1" "Dark Bluish Gray" 27 False
+3958 "Plate 6 x 6" "Dark Bluish Gray" 4 False
+32064a "Technic Brick 1 x 2 with Axle Hole Type 1 [+ Opening] and Bottom Pin" "Dark Bluish Gray" 18 False
+3070b "Tile 1 x 1 with Groove" "Dark Bluish Gray" 12 False
+3070b "Tile 1 x 1 with Groove" "Dark Bluish Gray" 1 True
+3024 "Plate 1 x 1" Green 1 True
+3024 "Plate 1 x 1" Green 12 False
+3623 "Plate 1 x 3" Green 2 False
+3070b "Tile 1 x 1 with Groove" Green 62 False
+3070b "Tile 1 x 1 with Groove" Green 1 True
+3005 "Brick 1 x 1" "Light Bluish Gray" 2 False
+3004 "Brick 1 x 2" "Light Bluish Gray" 3 False
+3622 "Brick 1 x 3" "Light Bluish Gray" 17 False
+3010 "Brick 1 x 4" "Light Bluish Gray" 8 False
+3009 "Brick 1 x 6" "Light Bluish Gray" 5 False
+3003 "Brick 2 x 2" "Light Bluish Gray" 4 False
+2357 "Brick 2 x 2 Corner" "Light Bluish Gray" 22 False
+3024 "Plate 1 x 1" "Light Bluish Gray" 32 False
+3024 "Plate 1 x 1" "Light Bluish Gray" 2 True
+3023 "Plate 1 x 2" "Light Bluish Gray" 9 False
+3710 "Plate 1 x 4" "Light Bluish Gray" 2 False
+92593 "Plate Special 1 x 4 with 2 Studs" "Light Bluish Gray" 4 False
+3070b "Tile 1 x 1 with Groove" "Light Bluish Gray" 1 True
+3070b "Tile 1 x 1 with Groove" "Light Bluish Gray" 9 False
+3069b "Tile 1 x 2 with Groove" "Light Bluish Gray" 2 False
+63864 "Tile 1 x 3" "Light Bluish Gray" 4 False
+2431 "Tile 1 x 4 with Groove" "Light Bluish Gray" 3 False
+6636 "Tile 1 x 6 with Groove" "Light Bluish Gray" 4 False
+3623 "Plate 1 x 3" Lime 2 False
+3070b "Tile 1 x 1 with Groove" Lime 10 False
+3070b "Tile 1 x 1 with Groove" Lime 1 True
+3069b "Tile 1 x 2 with Groove" "Metallic Gold" 2 False
+96874 "Brick and Axle Separator v2.0" Orange 1 False
+3005 "Brick 1 x 1" Red 4 False
+3024 "Plate 1 x 1" Red 1 True
+3024 "Plate 1 x 1" Red 2 False
+3005 "Brick 1 x 1" "Reddish Brown" 16 False
+3024 "Plate 1 x 1" "Reddish Brown" 1 True
+3024 "Plate 1 x 1" "Reddish Brown" 37 False
+3023 "Plate 1 x 2" "Reddish Brown" 10 False
+3623 "Plate 1 x 3" "Reddish Brown" 1 False
+3021 "Plate 2 x 3" "Reddish Brown" 1 False
+3958 "Plate 6 x 6" "Reddish Brown" 4 False
+3070b "Tile 1 x 1 with Groove" "Reddish Brown" 9 False
+3070b "Tile 1 x 1 with Groove" "Reddish Brown" 1 True
+3024 "Plate 1 x 1" Tan 1 True
+3024 "Plate 1 x 1" Tan 1 False
+3024pr0003 "Plate 1 x 1 with Minecraft Steve Eyes Print" Tan 1 True
+3024pr0004 "Plate 1 x 1 with Minecraft Steve Nose and Mouth Print" Tan 1 True
+3070b "Tile 1 x 1 with Groove" Tan 1 True
+3070b "Tile 1 x 1 with Groove" Tan 30 False
+3024 "Plate 1 x 1" Trans-Clear 8 False
+3023 "Plate 1 x 2" Trans-Clear 2 False
+54200 "Slope 30° 1 x 1 x 2/3 (Cheese Slope)" "Trans-Dark Blue" 4 False
+54200 "Slope 30° 1 x 1 x 2/3 (Cheese Slope)" "Trans-Dark Blue" 1 True
+3070b "Tile 1 x 1 with Groove" Trans-Red 1 True
+3070b "Tile 1 x 1 with Groove" Trans-Red 9 False

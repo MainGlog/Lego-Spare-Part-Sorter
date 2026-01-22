@@ -1,0 +1,82 @@
+"Part Number" Name Color Quantity "Is Spare Part"
+3004 "Brick 1 x 2" Black 2 False
+3010 "Brick 1 x 4" Black 2 False
+3003 "Brick 2 x 2" Black 14 False
+3001 "Brick 2 x 4" Black 4 False
+4131 "Door 1 x 4 x 5" Black 1 False
+3023 "Plate 1 x 2" Black 4 False
+3022 "Plate 2 x 2" Black 2 False
+3021 "Plate 2 x 3" Black 2 False
+6141 "Plate Round 1 x 1 with Solid Stud" Black 4 False
+6141 "Plate Round 1 x 1 with Solid Stud" Black 1 True
+3039 "Slope 45° 2 x 2" Black 2 False
+4287b "Slope Inverted 34° 3 x 1 with Internal Stopper" Black 2 False
+3004 "Brick 1 x 2" Blue 2 False
+3003 "Brick 2 x 2" Blue 2 False
+3002 "Brick 2 x 3" Blue 2 False
+3001 "Brick 2 x 4" Blue 2 False
+4728 "Plant, Flower 2 x 2 - Round [Open Stud]" Blue 1 False
+3298 "Slope 33° 3 x 2" Blue 2 False
+3039 "Slope 45° 2 x 2" Blue 2 False
+3660 "Slope Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]" Blue 2 False
+4727 "Plant, Flower 2 x 2 Leaves - Angular" "Bright Green" 1 False
+3005 "Brick 1 x 1" Green 4 False
+3005pr9996 "Brick 1 x 1 with Simple Eye Black and White Print" Green 1 True
+3005pr9996 "Brick 1 x 1 with Simple Eye Black and White Print" Green 2 False
+3004 "Brick 1 x 2" Green 2 False
+3010 "Brick 1 x 4" Green 2 False
+3003 "Brick 2 x 2" Green 14 False
+3002 "Brick 2 x 3" Green 2 False
+3001 "Brick 2 x 4" Green 4 False
+4744pr0004 "Brick Curved 2 x 4 x 2 Double with Red and White Striped Shirt and Overalls Print" Green 1 False
+3062b "Brick Round 1 x 1 Open Stud" Green 1 True
+3062b "Brick Round 1 x 1 Open Stud" Green 3 False
+4070 "Brick Special 1 x 1 with Headlight" Green 3 False
+3022 "Plate 2 x 2" Green 2 False
+3021 "Plate 2 x 3" Green 1 False
+3020 "Plate 2 x 4" Green 1 False
+3029 "Plate 4 x 12" Green 1 False
+3039 "Slope 45° 2 x 2" Green 2 False
+3665 "Slope Inverted 45° 2 x 1" Green 2 False
+3660 "Slope Inverted 45° 2 x 2 [Ovoid Bottom Pin, Bar-sized Stud Holes]" Green 2 False
+3004 "Brick 1 x 2" Lime 4 False
+3010 "Brick 1 x 4" Lime 2 False
+3003 "Brick 2 x 2" Lime 8 False
+3001 "Brick 2 x 4" Lime 2 False
+6141 "Plate Round 1 x 1 with Solid Stud" Lime 1 True
+6141 "Plate Round 1 x 1 with Solid Stud" Lime 4 False
+3003 "Brick 2 x 2" Orange 4 False
+3005 "Brick 1 x 1" Red 2 False
+3004 "Brick 1 x 2" Red 4 False
+3010 "Brick 1 x 4" Red 2 False
+3003 "Brick 2 x 2" Red 14 False
+3001 "Brick 2 x 4" Red 4 False
+3007 "Brick 2 x 8" Red 2 False
+3659 "Brick Arch 1 x 4" Red 2 False
+4744pr0002 "Brick Curved 2 x 4 x 2 Double with Freckled Face Print" Red 1 False
+4728 "Plant, Flower 2 x 2 - Round [Open Stud]" Red 1 False
+3022 "Plate 2 x 2" Red 1 False
+6141 "Plate Round 1 x 1 with Solid Stud" Red 1 True
+6141 "Plate Round 1 x 1 with Solid Stud" Red 4 False
+3039 "Slope 45° 2 x 2" Red 2 False
+4132 "Window 2 x 4 x 3 Frame with Solid Studs" Red 1 False
+3004 "Brick 1 x 2" "Reddish Brown" 2 False
+3003 "Brick 2 x 2" "Reddish Brown" 4 False
+3005pr9996 "Brick 1 x 1 with Simple Eye Black and White Print" White 2 False
+3010 "Brick 1 x 4" White 2 False
+3003 "Brick 2 x 2" White 6 False
+3001 "Brick 2 x 4" White 2 False
+4130 "Door Frame 2 x 4 x 5" White 1 False
+33303 "Picket Fence 1 x 4 x 2" White 2 False
+4133 "Window 2 x 4 x 3 Pane" White 1 False
+3005 "Brick 1 x 1" Yellow 2 False
+3010 "Brick 1 x 4" Yellow 2 False
+3003 "Brick 2 x 2" Yellow 14 False
+3003pr0053 "Brick 2 x 2 with Eye with White Print on Two Sides, Offset" Yellow 1 False
+3001 "Brick 2 x 4" Yellow 4 False
+298c02 "Lever Small Base with Black Lever" Yellow 2 False
+298c02 "Lever Small Base with Black Lever" Yellow 1 True
+4728 "Plant, Flower 2 x 2 - Round [Open Stud]" Yellow 1 False
+4286 "Slope 33° 3 x 1" Yellow 2 False
+3039 "Slope 45° 2 x 2" Yellow 2 False
+4287b "Slope Inverted 34° 3 x 1 with Internal Stopper" Yellow 2 False
